@@ -1,7 +1,5 @@
-# Welcome to the JavacordCommander Wiki thingy
-
-Currently, this is just a copy and paste of the README file, but I'll update it later. :+1: 
-
+# JavacordCommander
+A wrapper that allows for easy creation of bot commands via the use of Javacord
 
 # Installing JavacordCommander
 
@@ -23,33 +21,35 @@ Add the following to your pom.xml file;
 	<dependency>
             <groupId>space.gatt.javacordcommander</groupId>
             <artifactId>javacordcommander</artifactId>
-            <version>1.0.1</version>
+            <version>1.0.4</version>
         </dependency>
 	...
 </dependencies>
 ```
 
-**The current version of Javacord Commander is:** ```1.0.1```
+**The current version of Javacord Commander is:** ```1.0.4```
+
+*Changelog is at the bottom of the README*
 
 If you don't use Maven, you can download the latest .JAR file from the Maven Repository here: http://dev.gatt.space/maven/space/gatt/javacordcommander/javacordcommander/
 
 # Registering commands
 
 ```java
-DiscordAPI api = new DiscordAPI(...);
+DiscordAPI api = Javacord.getApi(...);
 JavacordCommander jcc = new JavacordCommander(api);
 jcc.enableSnooper("your.package.here");
 ```
 or
 ```java
-DiscordAPI api = new DiscordAPI(...);
+DiscordAPI api = Javacord.getApi(...);
 JavacordCommander jcc = new JavacordCommander(api, "your.package.here");
 ```
 By using the second method, the ```enableSnooper()``` method is automatically called.
 
 # Creating Commands
 
-The following is an example command from my own bot "Gasai Bot"
+The following is an example command from my own bot [Gasai Bot](https://github.com/RealGatt/GasaiBot)
 
 ```java
 @Command("botinfo")
@@ -88,6 +88,4 @@ The @Group tag defines what set of commands it will be a part of. This is mainly
 @Permissions has two values. Value is a String array, which defines the possible ranks a user must have to run the command. Currently, they only need to have one of the possible ranks. There is also a boolean called "adminOnly", which requires that the user is added to the "adminUsers" list within the JavacordCommander class.
 
 
-**This current version of the README is a quick-writeup for people to get the idea of JavacordCommander, I'll write up a proper version later.
-
-*Last Updated: 19/4/16 10:00PM AEST*
+**This current version of the README is a quick-writeup for people to get the idea of JavacordCommander, I'll write up a proper version later.**
