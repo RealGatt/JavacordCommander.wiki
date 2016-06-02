@@ -1,6 +1,6 @@
 ### Latest Version: 1.0.13
 ***
-Changelog:
+## Changelog:
 ***
  > Loads of changes between 1.0.6 and 1.0.13. Here's a quick rundown;
 
