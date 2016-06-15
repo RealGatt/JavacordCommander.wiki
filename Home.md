@@ -21,13 +21,13 @@ Add the following to your pom.xml file;
 	<dependency>
             <groupId>space.gatt.javacordcommander</groupId>
             <artifactId>javacordcommander</artifactId>
-            <version>1.0.13</version>
+            <version>1.0.15</version>
         </dependency>
 	...
 </dependencies>
 ```
 
-**The current version of Javacord Commander is:** ```1.0.13```
+**The current version of Javacord Commander is:** ```1.0.15```
 
 **Changelog can be viewed [here](https://github.com/RealGatt/JavacordCommander/wiki/Changelog)
 
