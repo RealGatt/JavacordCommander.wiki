@@ -1,4 +1,4 @@
-### Latest Version: 1.0.15
+### Latest Version: 1.0.17
 ***
 ## Changelog:
 ***
