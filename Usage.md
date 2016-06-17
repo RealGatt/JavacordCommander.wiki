@@ -65,4 +65,4 @@ There is also a boolean called "adminOnly", which requires that the user is adde
 
 Usage:
 >`@Permissions(value = {"Bot Commander", "My Amazing Rank"}, adminOnly = false)`
-If this is used, the user will require both the 'My Amazing Rank' and 'Bot Commander' rank.
+If this is used, the user will require either the 'My Amazing Rank' or 'Bot Commander' rank.
